@@ -50,12 +50,7 @@ In Vercel Dashboard → Project Settings → Environment Variables:
 Add each variable for **Production**, **Preview**, and **Development**:
 
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://cgkvgpabfhodiglgeivr.supabase.co
-NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
-GOOGLE_API_KEY=AIzaSy...
-GOOGLE_GENERATIVE_AI_API_KEY=AIzaSy... (same as GOOGLE_API_KEY)
-GOOGLE_API_KEY_FALLBACK=AIzaSy... (optional)
-```
+
 
 ### 5. Deploy
 Click "Deploy" and wait for build to complete.
